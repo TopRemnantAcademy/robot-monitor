@@ -48,5 +48,5 @@ bcrypt==4.0.1
 # Use OTLP/HTTP rather than gRPC: port 4318 is allowed on most intranets, and it avoids the grpcio dependency tree.
 opentelemetry-sdk==1.22.0
 opentelemetry-exporter-otlp-proto-http==1.22.0
-opentelemetry-instrumentation-fastapi==0.43b0
+opentelemetry-instrumentation-fastapi==0.67b1
 opentelemetry-instrumentation-asyncpg==0.43b0
