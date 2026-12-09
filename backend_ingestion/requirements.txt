@@ -46,7 +46,7 @@ bcrypt==4.0.1
 # `0.43b0` is the version paired with SDK `1.22.0` (the instrumentation package's metadata pins the SDK's
 # lower-bound; local verification confirmed all 4 packages install together and import fine, see PR "verification" section).
 # Use OTLP/HTTP rather than gRPC: port 4318 is allowed on most intranets, and it avoids the grpcio dependency tree.
-opentelemetry-sdk==1.22.0
+opentelemetry-sdk==1.46.1
 opentelemetry-exporter-otlp-proto-http==1.22.0
 opentelemetry-instrumentation-fastapi==0.43b0
 opentelemetry-instrumentation-asyncpg==0.43b0
