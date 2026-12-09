@@ -39,7 +39,7 @@ setuptools<81
 # and bcrypt 5.x instead raises ValueError directly → register/login all return 500.
 # Local verification: under bcrypt 5.0.0, POST /auth/register returns 500 (ValueError: password
 # cannot be longer than 72 bytes); after downgrading to 4.0.1 it returns 201. See the PR's "verification" section.
-bcrypt==4.0.1
+bcrypt==5.1.0
 
 # ---- OpenTelemetry (order 16 T3) ----
 # Note the version lines: OTel Python's API/SDK is 1.x, while the instrumentation packages are 0.x beta.
