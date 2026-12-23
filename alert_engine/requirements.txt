@@ -4,4 +4,4 @@ redis[hiredis]==8.1.0
 # CI's backend job installs both requirements files into the same venv; divergence causes pip ResolutionImpossible.
 pydantic-settings==2.16.2
 pydantic==2.14.3
-prometheus-client==0.26.0
+prometheus-client==0.27.0
